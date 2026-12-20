@@ -36,9 +36,9 @@ A web-based examination management system designed to streamline examination sch
 [View Repository]:(https://github.com/aditiadya9/examination-management-portal)
 
 ### 2. InterruptGuard
-An ongoing AI-powered real-time speech system focused on handling user interruptions and conversational recovery.
+An AI-powered real-time speech system focused on handling user interruptions and conversational recovery.
 
-**Status:** Under development.
+**Status:** Currently under development. Repository is private.
 
 [View Repository]:(https://github.com/aditiadya9/InterruptGuard)
 
